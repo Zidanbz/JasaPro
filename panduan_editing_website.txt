@@ -128,15 +128,15 @@ Vercel adalah platform cloud yang sangat mudah digunakan untuk mendeploy (hostin
 ---
 Prasyarat:
 ---
-- Akun di salah satu layanan Git: GitHub, GitLab, atau Bitbucket. Jika belum punya, Anda bisa membuatnya gratis di github.com.
-- Kode website ini sudah di-upload ke repository di akun Git Anda.
+- **Akun GitHub (Wajib):** Untuk menggunakan Vercel, Anda wajib memiliki akun GitHub. Jika belum punya, Anda bisa membuatnya secara gratis di github.com. Vercel akan terhubung ke akun GitHub Anda untuk mengambil kode website.
+- **Repository Kode:** Kode sumber website ini harus sudah di-upload ke sebuah "repository" di akun GitHub Anda.
 
 ---
 Langkah-langkah Deployment:
 ---
 1.  **Daftar atau Login ke Vercel:**
     - Buka vercel.com.
-    - Anda bisa mendaftar dengan mudah menggunakan akun GitHub, GitLab, atau Bitbucket Anda. Klik "Continue with GitHub" (atau yang lainnya) untuk proses yang lebih cepat.
+    - Klik "Continue with GitHub" untuk mendaftar atau login menggunakan akun GitHub Anda. Ini adalah cara termudah dan paling direkomendasikan.
 
 2.  **Import Proyek Anda:**
     - Setelah login, Anda akan masuk ke dashboard Vercel.
