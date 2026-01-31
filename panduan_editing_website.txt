@@ -1,0 +1,128 @@
+
+Selamat datang di panduan editing website MitraJasa!
+
+Panduan ini dibuat untuk Anda yang tidak memiliki latar belakang teknis (non-developer) agar dapat dengan mudah mengubah konten utama di website Anda.
+
+==================================
+PRINSIP DASAR
+==================================
+- Anda hanya perlu mengubah teks yang berada di antara tanda petik tunggal (') atau petik ganda (").
+- Jangan mengubah kode di luar tanda petik, seperti tag HTML (<div, <p>, <h1>) atau properti lainnya, karena dapat merusak tampilan.
+- Website ini menggunakan Bahasa Indonesia. Semua perubahan konten harus dilakukan di file-file yang ada di dalam folder `src`.
+
+==================================
+LOKASI FILE PENTING
+==================================
+Semua file yang perlu Anda edit berada di dalam folder-folder berikut:
+- `src/app/layout.tsx` (Untuk judul utama website)
+- `src/components/layout/` (Untuk Header dan Footer)
+- `src/components/sections/` (Untuk setiap bagian konten di halaman utama)
+- `src/lib/placeholder-images.json` (Untuk mengubah gambar)
+
+
+==================================
+CARA MENGUBAH KONTEN
+==================================
+
+---
+1. MENGUBAH NAMA BRAND & JUDUL WEBSITE
+---
+Nama brand "MitraJasa" muncul di beberapa tempat.
+
+a. Judul Tab Browser:
+   - Buka file: `src/app/layout.tsx`
+   - Cari baris kode berikut:
+     `title: 'MitraJasa',`
+   - Ganti 'MitraJasa' dengan nama brand baru Anda.
+
+b. Header (Bagian Atas Website):
+   - Buka file: `src/components/layout/header.tsx`
+   - Cari baris kode ini:
+     `<span className="font-headline">MitraJasa</span>`
+   - Ganti 'MitraJasa' dengan nama brand Anda.
+
+c. Footer (Bagian Bawah Website):
+   - Buka file: `src/components/layout/footer.tsx`
+   - Cari baris kode ini:
+     `<span className="font-headline">MitraJasa</span>`
+   - Ganti 'MitraJasa' dengan nama brand Anda.
+   - Juga ubah di bagian hak cipta:
+     `<p>&copy; {new Date().getFullYear()} MitraJasa. Semua hak dilindungi.</p>`
+   - Ganti 'MitraJasa' dengan nama brand Anda.
+
+---
+2. MENGUBAH KONTEN HERO SECTION (HALAMAN DEPAN)
+---
+Ini adalah bagian pertama yang dilihat pengunjung.
+
+- Buka file: `src/components/sections/hero.tsx`
+- Untuk mengubah judul utama:
+  - Cari: `<h1>...<span className="text-primary">MitraJasa</span></h1>`
+  - Ubah teks "Tingkatkan Bisnis Anda Bersama" dan "MitraJasa".
+- Untuk mengubah deskripsi di bawah judul:
+  - Cari: `<p className="max-w-xl ...">`
+  - Ubah teks "Kami menyediakan solusi lengkap..." dengan deskripsi singkat bisnis Anda.
+
+---
+3. MENGUBAH DAFTAR LAYANAN
+---
+- Buka file: `src/components/sections/services.tsx`
+- Anda akan melihat daftar layanan seperti ini:
+  `const services = [ { icon: Megaphone, title: 'Pemasaran Digital', description: 'Jangkau lebih banyak pelanggan...' }, ... ];`
+- Anda bisa mengubah `title` (judul layanan) dan `description` (deskripsi singkat) untuk setiap layanan.
+- Cukup ganti teks di dalam tanda petik.
+
+---
+4. MENGUBAH TESTIMONI KLIEN
+---
+- Buka file: `src/components/sections/testimonials.tsx`
+- Cari `const testimonials = [ ... ];`
+- Di dalamnya, Anda akan menemukan daftar testimoni. Setiap testimoni memiliki format:
+  `{ name: 'Siti Aminah', business: 'Toko Roti Barokah', quote: 'Layanan pemasaran digital...', initial: 'SA' }`
+- Ubah nilai untuk `name` (nama klien), `business` (nama bisnis klien), `quote` (isi testimoni), dan `initial` (singkatan nama).
+
+---
+5. MENGUBAH AJAKAN (CALL TO ACTION / CTA) & KONTAK
+---
+a. Bagian Ajakan (CTA):
+   - Buka file: `src/components/sections/cta.tsx`
+   - Ubah judul di dalam `<h2>`: `Siap Mengembangkan Bisnis Anda?`
+   - Ubah deskripsi di dalam `<p>`: `Jangan tunda kesuksesan Anda...`
+
+b. Informasi Kontak di Footer:
+   - Buka file: `src/components/layout/footer.tsx`
+   - Alamat:
+     - Cari: `<span>Jl. Jend. Sudirman No. 123, Jakarta, Indonesia</span>`
+     - Ganti dengan alamat Anda.
+   - Email:
+     - Cari: `<a href="mailto:info@mitrajasa.com" ...>info@mitrajasa.com</a>`
+     - Ganti kedua 'info@mitrajasa.com' dengan email Anda.
+   - Nomor Telepon:
+     - Cari: `<a href="tel:+622112345678" ...>+62 21 1234 5678</a>`
+     - Ganti `+622112345678` dengan nomor telepon Anda (gunakan format internasional untuk link `tel:`). Ganti juga teks yang tampil.
+   - Nomor WhatsApp:
+     - Buka file `src/components/layout/header.tsx` dan `src/components/sections/cta.tsx`.
+     - Cari link yang mengandung `https://wa.me/6281234567890`.
+     - Ganti `6281234567890` dengan nomor WhatsApp Anda tanpa spasi atau simbol, diawali dengan kode negara (misal: 62 untuk Indonesia).
+
+---
+6. MENGUBAH GAMBAR
+---
+Semua gambar di website ini diatur dalam satu file untuk kemudahan.
+
+- Buka file: `src/lib/placeholder-images.json`
+- Anda akan melihat daftar gambar seperti ini:
+  `{ "id": "hero-business-setting", "description": "...", "imageUrl": "https://images.unsplash.com/...", "imageHint": "business meeting" }`
+- Untuk mengganti gambar, Anda perlu:
+  1. Upload gambar baru Anda ke sebuah layanan hosting gambar (misalnya Unsplash, Imgur, atau hosting Anda sendiri).
+  2. Salin URL gambar tersebut.
+  3. Ganti nilai `imageUrl` dengan URL gambar baru Anda.
+- Pastikan untuk mengganti gambar yang sesuai dengan `id`-nya (misal: `hero-business-setting` untuk gambar di hero section, `testimonial-client-1` untuk gambar testimoni pertama, dst).
+
+
+==================================
+SELESAI
+==================================
+Setelah Anda menyimpan perubahan pada file-file tersebut, tampilan website akan otomatis diperbarui. Jika terjadi kesalahan, Anda bisa membatalkan perubahan terakhir yang Anda buat.
+
+Semoga panduan ini membantu!
