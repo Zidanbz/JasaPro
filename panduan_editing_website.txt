@@ -121,6 +121,48 @@ Semua gambar di website ini diatur dalam satu file untuk kemudahan.
 
 
 ==================================
+CARA DEPLOY/HOSTING WEBSITE DI VERCEL
+==================================
+Vercel adalah platform cloud yang sangat mudah digunakan untuk mendeploy (hosting) website Next.js seperti ini. Dengan beberapa klik, website Anda bisa online dan diakses semua orang.
+
+---
+Prasyarat:
+---
+- Akun di salah satu layanan Git: GitHub, GitLab, atau Bitbucket. Jika belum punya, Anda bisa membuatnya gratis di github.com.
+- Kode website ini sudah di-upload ke repository di akun Git Anda.
+
+---
+Langkah-langkah Deployment:
+---
+1.  **Daftar atau Login ke Vercel:**
+    - Buka vercel.com.
+    - Anda bisa mendaftar dengan mudah menggunakan akun GitHub, GitLab, atau Bitbucket Anda. Klik "Continue with GitHub" (atau yang lainnya) untuk proses yang lebih cepat.
+
+2.  **Import Proyek Anda:**
+    - Setelah login, Anda akan masuk ke dashboard Vercel.
+    - Klik tombol "Add New..." lalu pilih "Project".
+    - Vercel akan menampilkan daftar repository dari akun Git Anda. Cari dan pilih repository website ini, lalu klik "Import".
+
+3.  **Konfigurasi Proyek:**
+    - Vercel sangat cerdas dan akan otomatis mendeteksi bahwa ini adalah proyek Next.js.
+    - Biasanya, Anda **tidak perlu mengubah pengaturan apa pun**. Semua sudah diatur secara default. Cukup pastikan "Framework Preset" terpilih "Next.js".
+    - Anda tidak perlu mengatur Environment Variables untuk proyek dasar ini.
+
+4.  **Deploy Website Anda:**
+    - Klik tombol "Deploy".
+    - Vercel akan mulai membangun dan mendeploy website Anda. Proses ini biasanya memakan waktu beberapa menit.
+    - Anda bisa melihat prosesnya secara langsung di layar.
+
+5.  **Selesai! Website Anda Sudah Online:**
+    - Setelah proses selesai, Vercel akan memberikan Anda sebuah URL (misalnya: `nama-proyek-anda.vercel.app`).
+    - Klik URL tersebut, dan Anda akan melihat website Anda sudah live dan bisa diakses oleh siapa saja di seluruh dunia!
+
+---
+Pembaruan Otomatis:
+---
+Setiap kali Anda membuat perubahan pada kode di repository Git Anda (misalnya, mengubah teks seperti panduan di atas dan menyimpannya), Vercel akan **otomatis** mendeploy ulang versi terbaru dari website Anda. Anda tidak perlu melakukan langkah manual lagi.
+
+==================================
 SELESAI
 ==================================
 Setelah Anda menyimpan perubahan pada file-file tersebut, tampilan website akan otomatis diperbarui. Jika terjadi kesalahan, Anda bisa membatalkan perubahan terakhir yang Anda buat.
